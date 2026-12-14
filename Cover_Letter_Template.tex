@@ -1,0 +1,71 @@
+% Compile with pdflatex. Keep HIT_Logo.pdf alongside this file.
+% Confirm the date and declarations before submitting.
+% Logo source: HIT Visual Identity System Guidelines, A-3-01, color artwork.
+% https://zri.hit.edu.cn/_upload/article/files/98/51/0533957a4593ace7556731065e61/375a362f-fbc3-4fc2-ba9e-2a62ab40d890.pdf#page=11
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=22mm,top=20mm,bottom=20mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{tgtermes}
+\usepackage{graphicx,xcolor}
+
+\definecolor{hitblue}{HTML}{005375}
+\definecolor{placeholder}{HTML}{465A68}
+\newcommand{\fillin}[1]{\textcolor{placeholder}{\textbf{\textit{[#1]}}}}
+\newcommand{\papertitle}{\fillin{Manuscript title}}
+\newcommand{\paperauthors}{\fillin{Full author list in manuscript order}}
+\newcommand{\correspondent}{\fillin{Corresponding author's name}}
+\newcommand{\journalname}{\fillin{Journal name}}
+\newcommand{\letterdate}{\fillin{Submission date}}
+\newcommand{\department}{\fillin{Department or research center}}
+\newcommand{\emailaddress}{\fillin{Email address}}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt}
+\pagestyle{empty}
+
+\begin{document}
+\raggedright
+\noindent
+\begin{minipage}[c]{0.34\linewidth}
+  \includegraphics[width=52mm]{HIT_Logo.pdf}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.65\linewidth}
+  \raggedleft
+  \setlength{\parskip}{3pt}
+  {\color{hitblue}\fontsize{22}{26}\selectfont\bfseries Cover Letter}\par
+  \textbf{Manuscript:} \textit{\papertitle}\par
+  \textbf{Authors:} \paperauthors\par
+  \textbf{Corresponding Author:} \correspondent\par
+  {\small\textbf{Submitted to:} \textit{\journalname} \enspace\textbar\enspace \letterdate}
+\end{minipage}\par
+{\color{hitblue}\rule{\linewidth}{0.5pt}}\par
+\vspace{2mm}
+
+Dear Editor,
+
+We submit our manuscript for consideration in \textit{\journalname}.
+
+We investigate \fillin{research problem and why it matters}. The work is relevant to readers of the journal because \fillin{explain the connection to the journal's scope}.
+
+The main contributions are summarized below.
+\begin{itemize}
+  \setlength{\itemsep}{2pt}
+  \setlength{\parsep}{0pt}
+  \setlength{\parskip}{0pt}
+  \item \fillin{State the main theoretical, methodological, or empirical contribution.}
+  \item \fillin{Summarize the second contribution and what it enables.}
+  \item \fillin{Give the strongest result and the conditions under which it was obtained.}
+\end{itemize}
+
+Thank you for considering our manuscript.
+
+Sincerely,\par
+\textbf{\correspondent}\\
+\department\\
+Harbin Institute of Technology\\
+\emailaddress
+
+{\color[HTML]{CED3D7}\rule{\linewidth}{0.5pt}}\par
+\textbf{Declarations}\par
+We confirm that the manuscript has not been published previously and is not under consideration elsewhere. All authors have approved the manuscript and its submission.
+\end{document}
