@@ -33,6 +33,11 @@
 \newcommand{\contributionthree}{[key result]}
 \newcommand{\conditions}{[conditions of the study]}
 
+\definecolor{placeholder}{HTML}{465A68}
+\newcommand{\fillin}[1]{\textcolor{placeholder}{\textbf{\textit{#1}}}}
+% For plain text after filling in the fields, uncomment the next line.
+% \renewcommand{\fillin}[1]{#1}
+
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{7pt}
 \pagestyle{empty}
@@ -47,39 +52,39 @@
   \raggedleft
   \setlength{\parskip}{3pt}
   {\color{hitblue}\fontsize{22}{26}\selectfont\bfseries Cover Letter}\par
-  \textbf{Manuscript:} \textit{\papertitle}\par
-  \textbf{Authors:} \paperauthors\par
-  \textbf{Corresponding Author:} \correspondent\par
-  {\small\textbf{Submitted to:} \textit{\journalname} \enspace\textbar\enspace \letterdate}
+  \textbf{Manuscript:} \textit{\fillin{\papertitle}}\par
+  \textbf{Authors:} \fillin{\paperauthors}\par
+  \textbf{Corresponding Author:} \fillin{\correspondent}\par
+  {\small\textbf{Submitted to:} \textit{\fillin{\journalname}} \enspace\textbar\enspace \fillin{\letterdate}}
 \end{minipage}\par
 {\color{hitblue}\rule{\linewidth}{0.5pt}}\par
 \vspace{2mm}
 
 Dear Editor,
 
-We are pleased to submit our manuscript entitled ``\textit{\papertitle}'' for consideration for publication in \textit{\journalname}.
+We are pleased to submit our manuscript entitled ``\textit{\fillin{\papertitle}}'' for consideration for publication in \textit{\fillin{\journalname}}.
 
-In this manuscript, we investigate \researchproblem{} in the context of \studycontext. To address this problem, we propose \approach. We believe that this work will be of interest to the readers of \textit{\journalname} because it enables them to \journalfit.
+In this manuscript, we investigate \fillin{\researchproblem} in the context of \fillin{\studycontext}. To address this problem, we propose \fillin{\approach}. We believe that this work will be of interest to the readers of \textit{\fillin{\journalname}} because it enables them to \fillin{\journalfit}.
 
 The main contributions of this work are summarized below.
 \begin{itemize}
   \setlength{\itemsep}{2pt}
   \setlength{\parsep}{0pt}
   \setlength{\parskip}{0pt}
-  \item We develop \contributionone{} to \purpose.
-  \item We establish that \contributiontwo.
-  \item Using \evidence, we show that \contributionthree{} under \conditions.
+  \item We develop \fillin{\contributionone} to \fillin{\purpose}.
+  \item We establish that \fillin{\contributiontwo}.
+  \item Using \fillin{\evidence}, we show that \fillin{\contributionthree} under \fillin{\conditions}.
 \end{itemize}
 
-Thank you for considering our manuscript. We would be grateful for the opportunity to have it reviewed for possible publication in \textit{\journalname}.
+Thank you for considering our manuscript. We would be grateful for the opportunity to have it reviewed for possible publication in \textit{\fillin{\journalname}}.
 
 Sincerely,\par
-\textbf{\correspondent}\\
-\department\\
+\textbf{\fillin{\correspondent}}\\
+\fillin{\department}\\
 Harbin Institute of Technology\\
-Email: \emailaddress
+Email: \fillin{\emailaddress}
 
 {\color[HTML]{CED3D7}\rule{\linewidth}{0.5pt}}\par
 \textbf{Declarations}\par
-We confirm that the manuscript is original, has not been published previously, and is not currently under consideration by any other journal. All authors have read and approved the final version of the manuscript and agree to its submission to \textit{\journalname}.
+We confirm that the manuscript is original, has not been published previously, and is not currently under consideration by any other journal. All authors have read and approved the final version of the manuscript and agree to its submission to \textit{\fillin{\journalname}}.
 \end{document}
