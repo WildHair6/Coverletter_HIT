@@ -9,15 +9,29 @@
 \usepackage{graphicx,xcolor}
 
 \definecolor{hitblue}{HTML}{005375}
-\definecolor{placeholder}{HTML}{465A68}
-\newcommand{\fillin}[1]{\textcolor{placeholder}{\textbf{\textit{[#1]}}}}
-\newcommand{\papertitle}{\fillin{Manuscript title}}
-\newcommand{\paperauthors}{\fillin{Full author list in manuscript order}}
-\newcommand{\correspondent}{\fillin{Corresponding author's name}}
-\newcommand{\journalname}{\fillin{Journal name}}
-\newcommand{\letterdate}{\fillin{Submission date}}
-\newcommand{\department}{\fillin{Department or research center}}
-\newcommand{\emailaddress}{\fillin{Email address}}
+% Replace each [placeholder], including its brackets. Keep the surrounding braces.
+% Include articles where needed. Omit final punctuation in the fields below.
+\newcommand{\papertitle}{[Manuscript title]}
+\newcommand{\paperauthors}{[Full author list in manuscript order]}
+\newcommand{\correspondent}{[Corresponding author's name]}
+\newcommand{\journalname}{[Journal name]}
+\newcommand{\letterdate}{[Submission date]}
+\newcommand{\department}{[Department or research center]}
+\newcommand{\emailaddress}{[Email address]}
+
+% Research summary. Use a verb phrase after "enables them to".
+\newcommand{\researchproblem}{[research problem]}
+\newcommand{\studycontext}{[research setting]}
+\newcommand{\approach}{[proposed approach]}
+\newcommand{\journalfit}{[specific benefit to readers]}
+
+% Contributions. Use a verb phrase after "to" and complete clauses after "that".
+\newcommand{\contributionone}{[new method or framework]}
+\newcommand{\purpose}{[objective]}
+\newcommand{\contributiontwo}{[main theoretical or empirical finding]}
+\newcommand{\evidence}{[type of evidence]}
+\newcommand{\contributionthree}{[key result]}
+\newcommand{\conditions}{[conditions of the study]}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{7pt}
@@ -43,29 +57,29 @@
 
 Dear Editor,
 
-We submit our manuscript for consideration in \textit{\journalname}.
+We are pleased to submit our manuscript entitled ``\textit{\papertitle}'' for consideration for publication in \textit{\journalname}.
 
-We investigate \fillin{research problem and why it matters}. The work is relevant to readers of the journal because \fillin{explain the connection to the journal's scope}.
+In this manuscript, we investigate \researchproblem{} in the context of \studycontext. To address this problem, we propose \approach. We believe that this work will be of interest to the readers of \textit{\journalname} because it enables them to \journalfit.
 
-The main contributions are summarized below.
+The main contributions of this work are summarized below.
 \begin{itemize}
   \setlength{\itemsep}{2pt}
   \setlength{\parsep}{0pt}
   \setlength{\parskip}{0pt}
-  \item \fillin{State the main theoretical, methodological, or empirical contribution.}
-  \item \fillin{Summarize the second contribution and what it enables.}
-  \item \fillin{Give the strongest result and the conditions under which it was obtained.}
+  \item We develop \contributionone{} to \purpose.
+  \item We establish that \contributiontwo.
+  \item Using \evidence, we show that \contributionthree{} under \conditions.
 \end{itemize}
 
-Thank you for considering our manuscript.
+Thank you for considering our manuscript. We would be grateful for the opportunity to have it reviewed for possible publication in \textit{\journalname}.
 
 Sincerely,\par
 \textbf{\correspondent}\\
 \department\\
 Harbin Institute of Technology\\
-\emailaddress
+Email: \emailaddress
 
 {\color[HTML]{CED3D7}\rule{\linewidth}{0.5pt}}\par
 \textbf{Declarations}\par
-We confirm that the manuscript has not been published previously and is not under consideration elsewhere. All authors have approved the manuscript and its submission.
+We confirm that the manuscript is original, has not been published previously, and is not currently under consideration by any other journal. All authors have read and approved the final version of the manuscript and agree to its submission to \textit{\journalname}.
 \end{document}
